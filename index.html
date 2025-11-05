@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FutureTech Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS Library for scroll animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      .animate-float {
+        animation: float 3s ease-in-out infinite;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-900 text-white font-sans">
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-gray-900/80 backdrop-blur-md border-b border-gray-700">
+      <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-pink-500">
+          FutureTech
+        </h1>
+
+        <ul class="hidden md:flex space-x-8 text-gray-300">
+          <li><a href="#home" class="hover:text-white transition">Home</a></li>
+          <li><a href="#features" class="hover:text-white transition">Features</a></li>
+          <li><a href="#about" class="hover:text-white transition">About</a></li>
+          <li><a href="#testimonials" class="hover:text-white transition">Testimonials</a></li>
+          <li><a href="#newsletter" class="hover:text-white transition">Subscribe</a></li>
+        </ul>
+
+        <a href="#contact" class="hidden md:inline-block bg-gradient-to-r from-indigo-500 to-pink-500 px-5 py-2 rounded-full font-semibold hover:scale-105 transition">
+          Get Started
+        </a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" data-aos="fade-up" class="min-h-screen flex flex-col md:flex-row justify-center items-center px-6 md:px-16 pt-28 md:pt-32">
+      <div class="flex-1 space-y-6 text-center md:text-left">
+        <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
+          <span class="bg-gradient-to-r from-indigo-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
+            Build Your Future
+          </span> with Innovation
+        </h1>
+        <p class="text-gray-400 max-w-lg mx-auto md:mx-0">
+          Empower your business with modern, scalable, and creative digital solutions built for the next generation.
+        </p>
+        <div class="flex justify-center md:justify-start space-x-4">
+          <a href="#features" class="bg-gradient-to-r from-indigo-500 to-pink-500 px-6 py-3 rounded-full font-semibold shadow-md hover:scale-105 transition-transform">
+            Explore Now
+          </a>
+          <a href="#contact" class="border border-gray-600 px-6 py-3 rounded-full font-semibold text-gray-300 hover:bg-gray-800 transition">
+            Contact Us
+          </a>
+        </div>
+      </div>
+
+      <div class="flex-1 mt-10 md:mt-0">
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Hero Illustration" class="w-80 md:w-96 mx-auto animate-float drop-shadow-2xl" />
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" data-aos="zoom-in" class="py-20 bg-gray-950">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold mb-12 bg-gradient-to-r from-indigo-400 to-pink-500 bg-clip-text text-transparent">
+          Our Powerful Features
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-10">
+          <div class="p-6 bg-white/10 backdrop-blur-lg rounded-2xl shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl" data-aos="fade-up">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="w-16 mx-auto mb-4" />
+            <h3 class="text-xl font-semibold mb-2">High Performance</h3>
+            <p class="text-gray-400">Experience unmatched speed with cutting-edge optimization.</p>
+          </div>
+
+          <div class="p-6 bg-white/10 backdrop-blur-lg rounded-2xl shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl" data-aos="fade-up" data-aos-delay="100">
+            <img src="https://cdn-icons-png.flaticon.com/512/906/906175.png" class="w-16 mx-auto mb-4" />
+            <h3 class="text-xl font-semibold mb-2">Cloud Integration</h3>
+            <p class="text-gray-400">Access and manage your data anywhere, anytime securely.</p>
+          </div>
+
+          <div class="p-6 bg-white/10 backdrop-blur-lg rounded-2xl shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl" data-aos="fade-up" data-aos-delay="200">
+            <img src="https://cdn-icons-png.flaticon.com/512/3237/3237472.png" class="w-16 mx-auto mb-4" />
+            <h3 class="text-xl font-semibold mb-2">AI Powered</h3>
+            <p class="text-gray-400">Smarter decisions powered by advanced artificial intelligence.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" data-aos="fade-right" class="py-20 px-6 bg-gradient-to-b from-gray-900 to-gray-950">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
+        <img src="https://cdn-icons-png.flaticon.com/512/1006/1006363.png" alt="About" class="w-72 md:w-96 mx-auto animate-float" />
+        <div class="flex-1 text-center md:text-left">
+          <h2 class="text-4xl font-bold mb-4 bg-gradient-to-r from-indigo-400 to-pink-500 bg-clip-text text-transparent">
+            Who We Are
+          </h2>
+          <p class="text-gray-400 mb-4">
+            At FutureTech, we’re passionate about designing digital experiences that inspire and innovate. From startups to enterprises, we help shape the future through technology.
+          </p>
+          <a href="#contact" class="inline-block bg-gradient-to-r from-indigo-500 to-pink-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform">
+            Learn More
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" data-aos="fade-up" class="py-20 bg-gray-950">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold mb-12 bg-gradient-to-r from-indigo-400 to-pink-500 bg-clip-text text-transparent">
+          What Our Clients Say
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-10">
+          <div class="p-6 bg-white/10 backdrop-blur-lg rounded-2xl shadow-lg hover:-translate-y-2 transition-transform">
+            <p class="text-gray-300 mb-4">“FutureTech helped us modernize our platform with zero downtime. Absolutely amazing!”</p>
+            <h4 class="font-semibold">— Sarah M.</h4>
+          </div>
+
+          <div class="p-6 bg-white/10 backdrop-blur-lg rounded-2xl shadow-lg hover:-translate-y-2 transition-transform">
+            <p class="text-gray-300 mb-4">“Brilliant UI/UX and top-notch performance. Our sales doubled after launch.”</p>
+            <h4 class="font-semibold">— John D.</h4>
+          </div>
+
+          <div class="p-6 bg-white/10 backdrop-blur-lg rounded-2xl shadow-lg hover:-translate-y-2 transition-transform">
+            <p class="text-gray-300 mb-4">“Professional team with creative ideas. They deliver on time, every time.”</p>
+            <h4 class="font-semibold">— Priya R.</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" data-aos="zoom-in" class="py-20 bg-gray-900">
+      <div class="max-w-4xl mx-auto text-center p-10 bg-white/10 backdrop-blur-lg rounded-2xl shadow-lg">
+        <h2 class="text-3xl font-bold mb-4 bg-gradient-to-r from-indigo-400 to-pink-500 bg-clip-text text-transparent">
+          Subscribe to Our Newsletter
+        </h2>
+        <p class="text-gray-400 mb-6">Get the latest tech trends, updates, and offers straight to your inbox.</p>
+        <form class="flex flex-col sm:flex-row justify-center gap-4">
+          <input type="email" placeholder="Enter your email" class="px-4 py-3 rounded-full w-full sm:w-2/3 text-gray-900 focus:outline-none" required>
+          <button type="submit" class="bg-gradient-to-r from-indigo-500 to-pink-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition">
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" data-aos="zoom-in" class="py-20 bg-gradient-to-r from-indigo-500 to-pink-500 text-center">
+      <h2 class="text-4xl font-bold mb-4">Ready to Build the Future?</h2>
+      <p class="text-gray-100 mb-8 max-w-2xl mx-auto">
+        Join hundreds of businesses already growing with FutureTech. Let's create something extraordinary together.
+      </p>
+      <a href="#" class="bg-white text-indigo-600 px-8 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transition-transform">
+        Contact Us Today
+      </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-6 text-center text-gray-400 border-t border-gray-700">
+      <p>© 2025 FutureTech. All rights reserved.</p>
+    </footer>
+
+    <!-- Initialize AOS -->
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
